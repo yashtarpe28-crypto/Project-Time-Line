@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.time-line-container {
+  background: #ffffff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading-journey {
+  color: #171f46;
+  font-size: 20px;
+  font-family: 'roboto';
+}
+.ccbp-heading {
+  font-size: 26px;
+  font-family: 'roboto';
+  color: #1e293b;
+}
+.chorno-container {
+  width: 70%;
+}

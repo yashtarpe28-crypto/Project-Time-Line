@@ -1,0 +1,41 @@
+/* Write your CSS here */
+.image-project {
+  height: 350px;
+  width: 400px;
+  border-radius: 10px;
+}
+.duration-container {
+  display: flex;
+  justify-content: space-between;
+}
+.project-text-heading {
+  color: #1e293b;
+  font-size: 17px;
+  font-weight: bold;
+  display: flex;
+  align-items: flex-start;
+}
+.icon-calender {
+  margin-left: 180px;
+  margin-top: 20px;
+  margin-right: 10px;
+}
+.duration-container-project {
+  display: flex;
+}
+.duration {
+  color: #1e293b;
+  font-family: 'roboto';
+  font-size: 13px;
+  padding-top: 3px;
+  font-weight: bold;
+}
+.visit{
+  text-decoration: none;
+  text-align: start;
+  display: flex;
+  align-items: flex-start;
+  margin-right: 300px;
+  color:#0967d2;
+  font-weight: bold;
+}

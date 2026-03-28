@@ -1,0 +1,52 @@
+/* Write your CSS here */
+.course-container {
+}
+.course-heading {
+  color: #1e293b;
+  font-family: 'roboto';
+  font-weight: bold;
+  font-size: 16px;
+  padding-left: 0px;
+}
+.title-duration-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.duration-time-course {
+  color: #1e293b;
+  font-family: 'roboto';
+  font-size: 12px;
+  font-weight: 600;
+}
+.icon-clock {
+  color: #1e293b;
+  height: 30px;
+  margin-left: 120px;
+  margin-top: 8px;
+  margin-right: 10px;
+}
+.duration-container {
+  display: flex;
+}
+.description-text {
+  color: #1e293b;
+}
+.list-name-container {
+  list-style-type: none;
+  display: flex;
+}
+.name-list {
+  border-radius: 6px;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  font-weight: bold;
+  font-size: 10px;
+  padding: 8px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+.container-list-name {
+  display: flex;
+  flex-wrap: wrap;
+}
